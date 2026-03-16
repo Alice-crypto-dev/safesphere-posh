@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>SafeSphere POSH – Women Safety & Legal Awareness</title>
+
+<style>
+
+body{
+font-family:Arial, sans-serif;
+margin:0;
+background:#f1f5f9;
+line-height:1.7;
+}
+
+/* HEADER */
+
+header{
+background:#0b5ed7;
+color:white;
+padding:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+}
+
+.logo{
+width:60px;
+height:60px;
+background:white;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+color:#0b5ed7;
+}
+
+/* NAVIGATION */
+
+nav{
+background:#063970;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO BANNER */
+
+.hero{
+background:url("https://images.unsplash.com/photo-1581093588401-22c7c47c4f98") center/cover;
+color:white;
+text-align:center;
+padding:120px 20px;
+animation:fadeIn 2s;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+from{opacity:0}
+to{opacity:1}
+}
+
+/* CONTENT */
+
+section{
+padding:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+margin-bottom:30px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+color:#0b5ed7;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table,th,td{
+border:1px solid #ccc;
+}
+
+th{
+background:#0b5ed7;
+color:white;
+}
+
+th,td{
+padding:10px;
+}
+
+button{
+background:#0b5ed7;
+color:white;
+padding:12px 20px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#063970;
+}
+
+/* SEARCH BOX */
+
+input{
+width:100%;
+padding:10px;
+margin-top:10px;
+margin-bottom:20px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+/* FLOWCHART */
+
+.flow{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.step{
+background:#e9f2ff;
+padding:15px;
+border-left:6px solid #0b5ed7;
+}
+
+/* FOOTER */
+
+footer{
+background:#063970;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+</style>
+
+
+<script>
+
+/* SEARCH FUNCTION */
+
+function searchCrime(){
+
+let input=document.getElementById("search").value.toLowerCase();
+let crimes=document.getElementsByClassName("crime");
+
+for(let i=0;i<crimes.length;i++){
+
+let text=crimes[i].innerText.toLowerCase();
+
+if(text.includes(input)){
+crimes[i].style.display="block";
+}
+
+else{
+crimes[i].style.display="none";
+}
+
+}
+
+}
+
+</script>
+
+</head>
+
+
+
+<body>
+
+
+<header>
+
+<div class="logo">SP</div>
+
+<div>
+<h2>SafeSphere POSH</h2>
+<p>Protecting Dignity at Work</p>
+</div>
+
+</header>
+
+
+
+<nav>
+
+<a href="#awareness">Women Safety</a>
+<a href="#posh">POSH Act</a>
+<a href="#cyber">Cyber Crimes</a>
+<a href="#database">Crime Database</a>
+<a href="#flowchart">Complaint Process</a>
+<a href="#helpline">Helplines</a>
+<a href="#report">Report Crime</a>
+
+</nav>
+
+
+
+<div class="hero">
+
+<h1>Women Safety & Legal Awareness Portal</h1>
+
+<p>Know Your Rights • Speak Up • Stay Protected</p>
+
+</div>
+
+
+
+<section id="awareness">
+
+<div class="card">
+
+<h2>Women Safety and Legal Awareness in India</h2>
+
+<p>
+Women’s safety is a fundamental aspect of a just and equal society.
+Several Indian laws protect women from harassment, violence and cyber crimes.
+</p>
+
+<p>
+This platform provides awareness about women safety laws,
+cyber crime reporting mechanisms and government support systems.
+</p>
+
+</div>
+
+</section>
+
+
+
+<section id="posh">
+
+<div class="card">
+
+<h2>POSH Act 2013</h2>
+
+<p>
+The Sexual Harassment of Women at Workplace
+(Prevention, Prohibition and Redressal) Act, 2013
+ensures safe workplaces and provides complaint mechanisms.
+</p>
+
+<h3>Sexual Harassment Includes</h3>
+
+<ul>
+
+<li>Unwelcome physical contact</li>
+<li>Demand for sexual favors</li>
+<li>Sexually coloured remarks</li>
+<li>Showing pornography</li>
+<li>Unwelcome verbal or non-verbal conduct</li>
+
+</ul>
+
+<h3>Internal Complaints Committee</h3>
+
+<ul>
+
+<li>Presiding Officer (Senior Woman)</li>
+<li>Two employee members</li>
+<li>External NGO member</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+
+<section id="cyber">
+
+<div class="card">
+
+<h2>Cyber Crimes Against Women</h2>
+
+<ul>
+
+<li>Cyber Stalking</li>
+<li>Cyber Harassment</li>
+<li>Identity Theft</li>
+<li>Online Impersonation</li>
+<li>Morphing</li>
+<li>Revenge Porn</li>
+<li>Sextortion</li>
+<li>Doxxing</li>
+
+</ul>
+
+<p>Relevant IT Act Sections</p>
+
+<ul>
+
+<li>66C – Identity Theft</li>
+<li>66D – Cheating by Personation</li>
+<li>66E – Privacy Violation</li>
+<li>67 – Obscene Content</li>
+<li>67A – Sexually Explicit Content</li>
+<li>67B – Child Sexual Abuse Material</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+
+<section id="database">
+
+<div class="card">
+
+<h2>Search Cyber Crime Information</h2>
+
+<input type="text" id="search" onkeyup="searchCrime()" placeholder="Search crime type...">
+
+<div class="crime">
+
+<h3>Cyber Stalking</h3>
+
+<p>Repeated unwanted digital communication used to monitor or harass someone.</p>
+
+</div>
+
+<div class="crime">
+
+<h3>Identity Theft</h3>
+
+<p>Using someone’s personal data such as passwords or Aadhaar without permission.</p>
+
+</div>
+
+<div class="crime">
+
+<h3>Revenge Porn</h3>
+
+<p>Sharing intimate images online without consent.</p>
+
+</div>
+
+<div class="crime">
+
+<h3>Sextortion</h3>
+
+<p>Blackmail using private images or videos.</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="flowchart">
+
+<div class="card">
+
+<h2>POSH Complaint Procedure</h2>
+
+<div class="flow">
+
+<div class="step">1. Incident of Sexual Harassment Occurs</div>
+
+<div class="step">2. Victim files complaint to ICC within 3 months</div>
+
+<div class="step">3. Internal Complaints Committee initiates inquiry</div>
+
+<div class="step">4. Evidence and statements collected</div>
+
+<div class="step">5. Inquiry report submitted to employer</div>
+
+<div class="step">6. Employer takes disciplinary action</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="helpline">
+
+<div class="card">
+
+<h2>Government Helplines</h2>
+
+<table>
+
+<tr><th>Service</th><th>Number</th></tr>
+
+<tr><td>National Emergency</td><td>112</td></tr>
+
+<tr><td>Police</td><td>100</td></tr>
+
+<tr><td>Women Helpline</td><td>181</td></tr>
+
+<tr><td>Women Police</td><td>1091</td></tr>
+
+<tr><td>Cyber Crime</td><td>1930</td></tr>
+
+<tr><td>Child Helpline</td><td>1098</td></tr>
+
+</table>
+
+</div>
+
+</section>
+
+
+
+<section id="report">
+
+<div class="card">
+
+<h2>Official Reporting Portals</h2>
+
+<p>Use official government websites to report crimes.</p>
+
+<br>
+
+<a href="https://cybercrime.gov.in/Webform/Accept.aspx" target="_blank">
+
+<button>National Cyber Crime Portal</button>
+
+</a>
+
+<br><br>
+
+<a href="https://www.ncw.gov.in" target="_blank">
+
+<button>National Commission for Women</button>
+
+</a>
+
+<br><br>
+
+<a href="https://112.gov.in" target="_blank">
+
+<button>Emergency App</button>
+
+</a>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<p>SafeSphere POSH</p>
+
+<p>Protecting Dignity at Work</p>
+
+<p>Women Safety & Legal Awareness Portal</p>
+
+</footer>
+
+
+</body>
+
+</html>
